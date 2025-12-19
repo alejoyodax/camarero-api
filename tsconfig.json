@@ -1,0 +1,45 @@
+{
+  "include": ["src"],                                     // Incluir todos los archivos dentro de la carpeta src/
+  "exclude": ["node_modules", "dist"],                     // Excluir node_modules y la carpeta de salida compilada
+
+  "compilerOptions": {
+    // Sequelize-Typescript
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+
+    /* 🎯 Configuración del lenguaje y entorno */
+    "target": "ES2020",                                  // Establece la versión de JavaScript generada (ES2020 es moderno y compatible).
+    "module": "CommonJS",                                // Usa el sistema de módulos de Node.js.
+    "lib": ["ES2020"],                                   // Incluye definiciones para ES2020.
+    "rootDir": "./src",                                  // Carpeta raíz de los archivos fuente.
+    "outDir": "./dist",                                  // Carpeta donde se generará el código compilado.
+    "moduleResolution": "node",                          // Usa la resolución de módulos estilo Node.js.
+    "esModuleInterop": true,                             // Permite importar módulos CommonJS como si fueran ESModules.
+    "forceConsistentCasingInFileNames": true,            // Asegura que las mayúsculas y minúsculas en los imports sean consistentes.
+
+    /* ✔️ Verificación estricta de tipos */
+    "strict": true,                                      // Activa todas las opciones estrictas a continuación:
+    "noImplicitAny": true,                               // Error si una variable no tiene tipo definido e infiere 'any'.
+    "strictNullChecks": true,                            // Requiere tratar null y undefined de forma explícita.
+    "strictFunctionTypes": true,                         // Verifica compatibilidad estricta entre tipos de funciones.
+    "strictBindCallApply": true,                         // Verifica argumentos de métodos bind/call/apply.
+    "strictPropertyInitialization": true,                // Obliga a inicializar propiedades de clases en el constructor.
+    "noImplicitThis": true,                              // Error si 'this' tiene tipo implícito 'any'.
+    "useUnknownInCatchVariables": true,                  // Variables capturadas en catch tendrán tipo 'unknown' por defecto.
+    "alwaysStrict": true,                                // Incluye `"use strict";` en todos los archivos generados.
+
+    /* 🧹 Limpieza y calidad del código */
+    "noUnusedLocals": true,                              // Error si hay variables locales no utilizadas.
+    "noUnusedParameters": true,                          // Error si hay parámetros de función no usados.
+    "noImplicitReturns": true,                           // Obliga a que todas las rutas de una función devuelvan algo.
+    "noFallthroughCasesInSwitch": true,                  // Evita que los casos de switch se encadenen sin break.
+    "noUncheckedIndexedAccess": true,                    // Añade 'undefined' al acceder por índice a objetos.
+    "exactOptionalPropertyTypes": true,                  // Distingue entre 'prop?: tipo' y 'prop: tipo | undefined'.
+    "noImplicitOverride": true,                          // Requiere usar la palabra clave `override` al sobrescribir métodos.
+    "noPropertyAccessFromIndexSignature": true,          // Obliga a acceder por índice cuando se usan firmas de índice.
+    
+    /* ⚡ Rendimiento y comportamiento de compilación */
+    "skipLibCheck": true                                 // Omite la verificación de tipos en archivos .d.ts de terceros.
+  }
+}
+
